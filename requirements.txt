@@ -1,0 +1,8 @@
+# Credit replay, training helpers, dashboard generator, and the shared test suite
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.18.1
+joblib==1.6.0
+scikit-learn==1.9.1
+lightgbm==4.6.0
+threadpoolctl==3.8.0

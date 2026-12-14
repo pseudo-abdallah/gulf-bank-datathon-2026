@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="400" viewBox="0 0 1260 400" role="img" aria-labelledby="title desc">
+  <title id="title">Winner · Best Robust Model Award</title>
+  <desc id="desc">Team Byte me, Gulf Bank Datathon 2026. Second on the public leaderboard with 56.9 of 70 points.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" x2="1" y1="0" y2="0.15">
+      <stop stop-color="#081631"/><stop offset=".52" stop-color="#12275a"/><stop offset="1" stop-color="#2450bc"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#fff1ad"/><stop offset=".55" stop-color="#ffcd65"/><stop offset="1" stop-color="#e9952b"/>
+    </linearGradient>
+    <clipPath id="box"><rect width="1260" height="400" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#box)" font-family="Segoe UI, DejaVu Sans, sans-serif">
+    <rect width="1260" height="400" fill="url(#blue)"/>
+    <g fill="none" stroke="#7bafff" stroke-width="1.15" opacity=".42">
+      <path d="M500 275 Q790 205 1040 92 T1420 -180"/>
+      <path d="M510 275 Q794 194 1046 97 T1420 -172"/>
+      <path d="M520 275 Q798 183 1052 102 T1420 -164"/>
+      <path d="M530 275 Q802 172 1058 107 T1420 -156"/>
+      <path d="M540 275 Q806 161 1064 112 T1420 -148"/>
+      <path d="M550 275 Q810 150 1070 117 T1420 -140"/>
+      <path d="M560 275 Q814 139 1076 122 T1420 -132"/>
+      <path d="M570 275 Q818 128 1082 127 T1420 -124"/>
+      <path d="M580 275 Q822 117 1088 132 T1420 -116"/>
+      <path d="M590 275 Q826 106 1094 137 T1420 -108"/>
+      <path d="M600 275 Q830 95 1100 142 T1420 -100"/>
+      <path d="M610 275 Q834 84 1106 147 T1420 -92"/>
+      <path d="M620 275 Q838 73 1112 152 T1420 -84"/>
+      <path d="M630 275 Q842 62 1118 157 T1420 -76"/>
+      <path d="M640 275 Q846 51 1124 162 T1420 -68"/>
+      <path d="M650 275 Q850 40 1130 167 T1420 -60"/>
+      <path d="M660 275 Q854 29 1136 172 T1420 -52"/>
+      <path d="M670 275 Q858 18 1142 177 T1420 -44"/>
+      <path d="M680 275 Q862 7 1148 182 T1420 -36"/>
+      <path d="M690 275 Q866 -4 1154 187 T1420 -28"/>
+      <path d="M700 275 Q870 -15 1160 192 T1420 -20"/>
+      <path d="M710 275 Q874 -26 1166 197 T1420 -12"/>
+      <path d="M720 275 Q878 -37 1172 202 T1420 -4"/>
+      <path d="M730 275 Q882 -48 1178 207 T1420 4"/>
+      <path d="M740 275 Q886 -59 1184 212 T1420 12"/>
+      <path d="M750 275 Q890 -70 1190 217 T1420 20"/>
+      <path d="M760 275 Q894 -81 1196 222 T1420 28"/>
+    </g>
+    <g transform="translate(1083 123)">
+      <circle r="102" fill="#10275d" stroke="#6c9bf3" stroke-width="1.5"/>
+      <circle r="93" stroke="#ffda89" stroke-width="1.6" fill="none" stroke-dasharray="1 4"/>
+      <circle r="78" fill="#163575"/>
+      <g transform="translate(-59 -60) scale(1.85)" stroke-linejoin="round">
+        <path d="M19 15H5q0 21 19 21m22-21h13q0 21-19 21M32 39v13M20 57h24" stroke="#ffd177" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+        <path d="M14 8h36c0 23-6 34-18 34S14 31 14 8Z" fill="url(#gold)"/>
+        <path d="m32 14 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#132960"/>
+      </g>
+    </g>
+    <g transform="translate(50 38)">
+      <rect width="156" height="36" rx="8" fill="#ffd579"/>
+      <path d="m23 6 3.5 7 8 1-6 6 1.5 8-7-4-7 4 1.5-8-6-6 8-1z" fill="#0b1d44"/>
+      <text x="45" y="25" fill="#0b1d44" font-size="19" font-weight="bold" letter-spacing="1.5">WINNER</text>
+      <text x="179" y="25" fill="#b9d2ff" font-size="18" font-weight="bold" letter-spacing="2.8">TEAM BYTE ME</text>
+      <text x="-3" y="110" fill="#fff" font-size="61" letter-spacing="-2" font-weight="bold">Best Robust Model Award</text>
+      <text x="0" y="161" fill="#d7e6ff" font-size="26">Gulf Bank Datathon 2026  ·  5th Edition  ·  Data Science</text>
+    </g>
+    <path d="M0 251H1260V400H0Z" fill="#071633" opacity=".79"/>
+    <path d="M0 251H1260" stroke="#5b78ae" opacity=".5"/>
+    <text x="105" y="321" text-anchor="middle" font-weight="bold" fill="#ffda85" font-size="46" letter-spacing="-1.5">2nd</text>
+    <text x="105" y="357" text-anchor="middle" fill="#d4def2" font-size="18">Public leaderboard</text>
+    <path d="M210 282v84" stroke="#526896" opacity=".6"/>
+    <text x="315" y="321" text-anchor="middle" font-weight="bold" fill="#ffda85" font-size="46" letter-spacing="-1.5">56.9</text>
+    <text x="315" y="357" text-anchor="middle" fill="#d4def2" font-size="18">Points out of 70</text>
+    <path d="M420 282v84" stroke="#526896" opacity=".6"/>
+    <text x="525" y="321" text-anchor="middle" font-weight="bold" fill="#fff" font-size="46" letter-spacing="-1.5">0.659</text>
+    <text x="525" y="357" text-anchor="middle" fill="#d4def2" font-size="18">Credit score</text>
+    <path d="M630 282v84" stroke="#526896" opacity=".6"/>
+    <text x="735" y="321" text-anchor="middle" font-weight="bold" fill="#fff" font-size="46" letter-spacing="-1.5">0.970</text>
+    <text x="735" y="357" text-anchor="middle" fill="#d4def2" font-size="18">Fraud score</text>
+    <path d="M840 282v84" stroke="#526896" opacity=".6"/>
+    <text x="945" y="321" text-anchor="middle" font-weight="bold" fill="#76e9d7" font-size="46" letter-spacing="-1.5">0.610</text>
+    <text x="945" y="357" text-anchor="middle" fill="#d4def2" font-size="18">Credit robustness</text>
+    <path d="M1050 282v84" stroke="#526896" opacity=".6"/>
+    <text x="1155" y="321" text-anchor="middle" font-weight="bold" fill="#76e9d7" font-size="46" letter-spacing="-1.5">0.889</text>
+    <text x="1155" y="357" text-anchor="middle" fill="#d4def2" font-size="18">Fraud robustness</text>
+  </g>
+</svg>

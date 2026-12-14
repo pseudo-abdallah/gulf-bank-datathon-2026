@@ -1,0 +1,20 @@
+{
+  "credit.joblib": {
+    "task": "credit",
+    "commit": "f3ee4f7a2268512f1d8daf51e30865c7ec9d5b6a",
+    "path": "real_data_pipeline/handover/models/credit.joblib",
+    "sha256": "dbcefdf4731ea55fe01e1da10c54f4a7c62f71e4162aa9ff95bf0fd95186a0f8"
+  },
+  "fraud_model.json": {
+    "task": "fraud",
+    "commit": "02b538434de73cffcc9deb7d449436a69334389d",
+    "path": "task2_fraud/models/fraud_model.json",
+    "sha256": "1e59296e77d31d9be5b913d62ac7a5182d679d8d1325ebdfaa4597e9aa8fe88e"
+  },
+  "fraud_unusual.joblib": {
+    "task": "fraud",
+    "commit": "02b538434de73cffcc9deb7d449436a69334389d",
+    "path": "task2_fraud/models/fraud_unusual.joblib",
+    "sha256": "ea45fee0eda6951df4f8d22d3366796daaae2080c80ac84824929ac44f0f6cc4"
+  }
+}
