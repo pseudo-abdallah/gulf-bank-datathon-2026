@@ -86,4 +86,4 @@ Competition files, fitted weights, organizer code, credentials and row-level out
 
 [**@pseudo-abdallah**](https://github.com/pseudo-abdallah) · [**@Abdulla5w5**](https://github.com/Abdulla5w5) · **Maysan Chelbi** (credited as `ByteMe-Fraud` in the original history)
 
-This portfolio edition preserves the [original team project](https://github.com/Abdulla5w5/gulf-bank-datathon-models) and adapts our offline dashboard. The competition work was collaborative and included AI-assisted code and experiments. The dashboard redesign, synthetic demonstration, replay checks and documentation were prepared after the event.
+This portfolio edition preserves the [original team project] and adapts our offline dashboard. The competition work was collaborative and included AI-assisted code and experiments. The dashboard redesign, synthetic demonstration, replay checks and documentation were prepared after the event.
